@@ -180,5 +180,19 @@
    "bom": "115 years",
    "oppdrag": "Help Amundsen get the biscuits back before the dog, the Colonel, has eaten them all."
   }
+ },
+ {
+  "n": 14,
+  "tittel": "Potestempelet",
+  "naar": "Norge får sin egen grunnlov, 1814",
+  "bom": "212 år",
+  "oppdrag": "Hjelp Thomas å få alle til å stemple Grunnloven før de går hjem.",
+  "ting": "Klumpen med rød lakk",
+  "en": {
+   "tittel": "The Paw Stamp",
+   "naar": "Norway gets its own constitution, 1814",
+   "bom": "212 years",
+   "oppdrag": "Help Thomas get everyone to stamp the Constitution before they go home."
+  }
  }
 ]
