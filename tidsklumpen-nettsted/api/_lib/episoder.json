@@ -166,5 +166,19 @@
    "bom": "114 years",
    "oppdrag": "Help Anton find the way up on deck before the water comes."
   }
+ },
+ {
+  "n": 13,
+  "tittel": "Obersten",
+  "naar": "Først på Sørpolen, 1911",
+  "bom": "115 år",
+  "oppdrag": "Hjelp Amundsen å få tilbake kjeksen før hunden Obersten har spist opp alt.",
+  "ting": "Kjeksen til Obersten",
+  "en": {
+   "tittel": "The Colonel",
+   "naar": "First to the South Pole, 1911",
+   "bom": "115 years",
+   "oppdrag": "Help Amundsen get the biscuits back before the dog, the Colonel, has eaten them all."
+  }
  }
 ]
