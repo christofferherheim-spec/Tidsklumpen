@@ -152,5 +152,19 @@
    "bom": "57 years",
    "oppdrag": "Help Jack find his note before the computer stops the Moon landing."
   }
+ },
+ {
+  "n": 12,
+  "tittel": "Følg katten",
+  "naar": "Titanic synker, 1912",
+  "bom": "114 år",
+  "oppdrag": "Hjelp Anton å finne veien opp på dekk før vannet kommer.",
+  "ting": "Antons billett",
+  "en": {
+   "tittel": "Follow the Cat",
+   "naar": "The Titanic sinks, 1912",
+   "bom": "114 years",
+   "oppdrag": "Help Anton find the way up on deck before the water comes."
+  }
  }
 ]
