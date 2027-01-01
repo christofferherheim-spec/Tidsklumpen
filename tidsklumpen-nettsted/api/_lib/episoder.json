@@ -74,13 +74,13 @@
   "tittel": "Krittet",
   "naar": "Atombomben blir oppfunnet, 1945",
   "bom": "81 år",
-  "oppdrag": "Hjelp mannen med hatten å stoppe spionen før han slipper ut porten med verdens farligste regnestykke.",
+  "oppdrag": "Stopp spionen fra å stjele oppskriften på tavla. Du har en krittstump.",
   "ting": "Krittet fra tavla",
   "en": {
    "tittel": "The Chalk",
    "naar": "The atomic bomb is invented, 1945",
    "bom": "81 years",
-   "oppdrag": "Help the man with the hat stop the spy before he gets out of the gate with the most dangerous sum in the world."
+   "oppdrag": "Stop the spy from stealing the recipe on the blackboard. You have a stub of chalk."
   }
  },
  {
@@ -88,13 +88,13 @@
   "tittel": "Nei",
   "naar": "Krigen i Norge, 1942",
   "bom": "riktig dato, 84 år feil",
-  "oppdrag": "Hjelp Solveig å gjemme radioen før soldatene finner den.",
+  "oppdrag": "Hjelp Solveig å smugle radioen forbi soldatene. Du må være baby.",
   "ting": "Binders fra en jakkekrage",
   "en": {
    "tittel": "No",
    "naar": "The war in Norway, 1942",
    "bom": "84 years (right date)",
-   "oppdrag": "Help Solveig hide the radio before the soldiers find it."
+   "oppdrag": "Help Solveig smuggle the radio past the soldiers. You have to be the baby."
   }
  },
  {
